@@ -1,0 +1,8 @@
+<div style="position:relative; width:100vw; margin-left:calc(50% - 50vw); margin-top:-30px; margin-bottom:2em; height:{{ include.height | default: '200px' }}; background:url('{{ '/assets/images/banner_solar_orbiter.jpg' | relative_url }}') center/cover no-repeat;">
+  <div style="position:absolute; inset:0; background:linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0.15) 55%, rgba(0,0,0,0));"></div>
+  <div style="position:absolute; left:max(30px, calc(50% - 370px)); top:50%; transform:translateY(-50%); color:#fff;">
+    <div style="font-size:{{ include.size | default: '2.2em' }}; font-weight:600; line-height:1.1;">{{ include.title }}</div>
+    {% if include.subtitle %}<div style="font-size:1.15em; margin-top:0.4em;">{{ include.subtitle }}</div>{% endif %}
+  </div>
+  <div style="position:absolute; right:10px; bottom:6px; font-size:0.7em; color:rgba(255,255,255,0.8);">Image: ESA &amp; NASA/Solar Orbiter/EUI team</div>
+</div>

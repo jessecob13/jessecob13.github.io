@@ -26,10 +26,10 @@ Undergraduate physics and mathematics, 132 hours in total:
 
 ## Supervisors and mentors
 
-- Doctor Lina Hadid and Doctor Sae Aizawa, Laboratoire de Physique des Plasmas, Paris
-- Doctor Timothy Horbury, Imperial College London
-- Professor Christopher Owen and Doctor Daniel Verscharen, Mullard Space Science Laboratory, University College London
-- Doctor Christopher Chen and Professor David Burgess, Queen Mary University of London (doctorate)
-- Doctor Fan Guo and Doctor Xiangrong Fu, Los Alamos National Laboratory (summers 2020 and 2021)
-- Doctor Luca Sorriso-Valvo, University of Calabria
-- Professor Charles W. Smith, University of New Hampshire
+- Dr. Lina Hadid and Dr. Sae Aizawa, Laboratoire de Physique des Plasmas, Paris
+- Prof. Timothy Horbury, Imperial College London
+- Prof. Christopher Owen and Prof. Daniel Verscharen, Mullard Space Science Laboratory, University College London
+- Dr. Christopher Chen and Prof. David Burgess, Queen Mary University of London (doctorate)
+- Dr. Fan Guo and Dr. Xiangrong Fu, Los Alamos National Laboratory (summers 2020 and 2021)
+- Dr. Luca Sorriso-Valvo, University of Calabria
+- Prof. Charles W. Smith, University of New Hampshire

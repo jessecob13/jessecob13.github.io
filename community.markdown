@@ -6,7 +6,7 @@ permalink: /community/
 
 ## Leadership and organisation
 
-- Co-organiser, Royal Society Theo Murphy meeting *The Young Solar Wind: Birth and Beyond*, Bristol, 24–25 May 2027 (with Mathew Owens and Stephanie Yardley).
+- Lead organiser, Royal Society Theo Murphy meeting *The Young Solar Wind: Birth and Beyond*, Bristol, 24–25 May 2027 (with Mathew Owens and Stephanie Yardley).
 - Team lead, Solar Orbiter Hackathon, *Multi-scale structures of the solar wind*, November 2025.
 - Lead of a coordinated Solar Orbiter observing plan targeting the fast solar wind source.
 - Convener, National Astronomy Meeting, *Solar wind formation, evolution and properties in the age of Solar Orbiter and Parker Solar Probe* (2024–2025).

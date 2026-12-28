@@ -7,20 +7,13 @@ layout: home
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-<div style="position:relative; width:100vw; margin-left:calc(50% - 50vw); margin-top:-30px; margin-bottom:2em; height:320px; background:url('{{ '/assets/images/banner_solar_orbiter.jpg' | relative_url }}') center/cover no-repeat;">
-  <div style="position:absolute; inset:0; background:linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0.15) 55%, rgba(0,0,0,0));"></div>
-  <div style="position:absolute; left:max(30px, calc(50% - 370px)); top:50%; transform:translateY(-50%); color:#fff;">
-    <div style="font-size:2.6em; font-weight:600; line-height:1.1;">Jesse T. Coburn</div>
-    <div style="font-size:1.15em; margin-top:0.4em;">Postdoctoral researcher, Laboratoire de Physique des Plasmas, Paris</div>
-  </div>
-  <div style="position:absolute; right:10px; bottom:6px; font-size:0.7em; color:rgba(255,255,255,0.8);">Image: ESA &amp; NASA/Solar Orbiter/EUI team</div>
-</div>
+{% include banner.html title="Jesse T. Coburn" subtitle="Postdoctoral researcher, Laboratoire de Physique des Plasmas, Paris" height="320px" size="2.6em" %}
 
 <img src="{{ '/assets/images/profile_portrait.jpg' | relative_url }}" alt="Jesse T. Coburn" style="float:right; width:220px; margin:0 0 1em 1.5em;">
 
-I am a postdoctoral researcher at the [Laboratoire de Physique des Plasmas](https://www.lpp.polytechnique.fr/) in Paris, working with Lina Hadid and Sae Aizawa on how the solar wind interacts with planets, especially Mercury. I use heavy ions, through their velocity distribution functions and charge states, as kinetic diagnostics of heliospheric processes. This combines observations from Solar Orbiter and BepiColombo with hybrid particle-in-cell simulations.
+I am a postdoctoral researcher at the [Laboratoire de Physique des Plasmas](https://www.lpp.polytechnique.fr/) in Paris, working with Dr. Lina Hadid and Dr. Sae Aizawa on how the solar wind interacts with planets, especially Mercury. I use heavy ions, through their velocity distribution functions and charge states, as kinetic diagnostics of heliospheric processes. This combines observations from Solar Orbiter and BepiColombo with hybrid particle-in-cell simulations.
 
-Before Paris, I was at Imperial College London with Timothy Horbury. Before that, I worked at the Mullard Space Science Laboratory, University College London, with Christopher Owen and Daniel Verscharen, where I studied how wave–particle interactions regulate the solar wind electron heat flux. My doctorate at Queen Mary University of London, supervised by Christopher Chen and David Burgess, measured the effective mean free path of the solar wind. It won the Royal Astronomical Society's Keith Runcorn Prize. I grew up in New Hampshire, where I formed a passion for physics at a young age, and I started in solar wind turbulence as an undergraduate at the University of New Hampshire with Charles W. Smith.
+Before Paris, I was at Imperial College London with Prof. Timothy Horbury. Before that, I worked at the Mullard Space Science Laboratory, University College London, with Prof. Christopher Owen and Prof. Daniel Verscharen, where I studied how wave–particle interactions regulate the solar wind electron heat flux. My doctorate at Queen Mary University of London, supervised by Dr. Christopher Chen and Prof. David Burgess, measured the effective mean free path of the solar wind. It won the Royal Astronomical Society's Keith Runcorn Prize. I grew up in New Hampshire, where I formed a passion for physics at a young age, and I started in solar wind turbulence as an undergraduate at the University of New Hampshire with Prof. Charles W. Smith.
 
 My recent work includes tracing magnetic switchbacks back to their origin in the corona (*Nature Astronomy*, 2026) and a review of electron-mediated transport in the solar wind (*Space Science Reviews*, 2026).
 
