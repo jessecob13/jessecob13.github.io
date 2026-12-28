@@ -31,7 +31,7 @@ I compare the jump in temperature and speed of each species, from each inflow re
 
 ![Heavy-ion temperature and speed jumps across a reconnection exhaust]({{ '/assets/images/heavy_ion_jumps.png' | relative_url }})
 
-*Left: the temperature jump $\Delta T_i = T_{i,\mathrm{ex}} - T_{i,k}$ from each inflow region $k$ into the exhaust, against mass ratio $m_i/m_p$, for Region 1 (blue, inside the switchback) and Region 2 (green). Dashed lines: $\Delta T = m_i v_{A,L}^2/3$ for each region; black line: beam pick-up, $\Delta T = m_i \Delta V^2/3$ with $\Delta V = 88$ km/s; grey band: the 10th–90th percentiles of $\Delta V$. Right: the heavy-ion speed relative to the protons, $u_i - |\mathbf{u}_p|$, against mass per charge $A/Q$, in Region 1, Region 2 and the exhaust (red), with predictions for each.*
+*Left: the temperature jump $\Delta T_i = T_{i,\mathrm{ex}} - T_{i,k}$ from each inflow region $k$ into the exhaust, against mass ratio $m_i/m_p$, for Region 1 (blue, inside the switchback) and Region 2 (green). Dashed lines: $\Delta T = m_i v_{A,L}^2/3$ for each region; black line: beam pick-up, $\Delta T = m_i \Delta V^2/3$ with $\Delta V = 88$ km/s; grey band: the 10th–90th percentiles of $\Delta V$. Right: the heavy-ion speed relative to the protons, $u_i - \lvert \mathbf{u}_p \rvert $, against mass per charge $A/Q$, in Region 1, Region 2 and the exhaust (red), with predictions for each.*
 
 ## Heavy ions in Mercury's magnetosphere
 
