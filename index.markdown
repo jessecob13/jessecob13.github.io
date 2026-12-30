@@ -27,6 +27,22 @@ My recent work includes tracing magnetic switchbacks back to their origin in the
 
 *The neutral sheet of Mercury's magnetotail, where the reconnecting magnetic field component vanishes, in a LatHyS hybrid simulation with upstream conditions typical of Mercury at aphelion. The sheet is coloured by the proton flow along it: red towards the planet, blue down the tail.*
 
+### Magnetic reconnection in the solar wind
+
+<video controls muted loop playsinline width="100%">
+  <source src="{{ '/assets/videos/reconnection_solar_wind.mp4' | relative_url }}" type="video/mp4">
+</video>
+
+*A hybrid simulation of magnetic reconnection set up from conditions observed by Solar Orbiter, used to test how heavy ions are heated and accelerated in the exhaust. Top: the outflow speed $u_L$ (km/s). Bottom: the guide field $B_M$ (nT). Black lines are magnetic field lines; lengths are in proton inertial lengths $d_p$ and time in $\Omega_p^{-1}$.*
+
+### Current sheet instabilities with sodium ions
+
+<video controls muted loop playsinline width="100%">
+  <source src="{{ '/assets/videos/kink_sodium.mp4' | relative_url }}" type="video/mp4">
+</video>
+
+*The kink instability of a double Harris current sheet in the $y$–$z$ plane, with four ion populations, from a local hybrid simulation. From left: $B_x/B_0$ (black contour: $B_x = 0$), then the density $n/n_h$ of sheet protons, background protons, sheet sodium and background sodium. Lengths are in $d_p$ and time in $\Omega_p^{-1}$.*
+
 ### Where magnetic switchbacks come from
 
 ![Solar Dynamics Observatory image of the switchback source region with predicted magnetic footpoints]({{ '/assets/images/nature_astronomy_fig1.png' | relative_url }})
