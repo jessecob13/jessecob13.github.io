@@ -15,7 +15,7 @@ I am a postdoctoral researcher at the [Laboratoire de Physique des Plasmas](http
 
 Before Paris, I was at Imperial College London with Prof. Timothy Horbury. Before that, I worked at the Mullard Space Science Laboratory, University College London, with Prof. Christopher Owen and Prof. Daniel Verscharen, where I studied how wave–particle interactions regulate the solar wind electron heat flux. My doctorate at Queen Mary University of London, supervised by Dr. Christopher Chen and Prof. David Burgess, measured the effective mean free path of the solar wind. It won the Royal Astronomical Society's Keith Runcorn Prize. I grew up in New Hampshire, where I formed a passion for physics at a young age, and I started in solar wind turbulence as an undergraduate at the University of New Hampshire with Prof. Charles W. Smith.
 
-My recent work includes tracing magnetic switchbacks back to their origin in the corona (*Nature Astronomy*, 2026) and a review of electron-mediated transport in the solar wind (*Space Science Reviews*, 2026).
+My recent work includes tracing magnetic switchbacks back to their origin in the corona ([*Nature Astronomy*, 2026](https://doi.org/10.1038/s41550-026-02928-0)) and a review of electron-mediated transport in the solar wind ([*Space Science Reviews*, 2026](https://doi.org/10.1007/s11214-026-01328-0)).
 
 ## Current research
 

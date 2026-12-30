@@ -11,7 +11,7 @@ permalink: /projects/
 
 ## Hermite–Laguerre quasilinear theory of parallel ion instabilities
 
-Quasilinear evolution of the proton cyclotron and parallel firehose instabilities in which the whole shape of the proton distribution evolves, expanded in Hermite functions along the field and Laguerre functions across it, instead of being kept bi-Maxwellian. Includes phase mixing of the background, collisions and free-energy diagnostics, and is benchmarked against Astfalk and Jenko (2018).
+Quasilinear evolution of the proton cyclotron and parallel firehose instabilities in which the whole shape of the proton distribution evolves, expanded in Hermite functions along the field and Laguerre functions across it, instead of being kept bi-Maxwellian. Includes phase mixing of the background, collisions and free-energy diagnostics, and is benchmarked against [Astfalk and Jenko (2018)](https://doi.org/10.1029/2017JA025143).
 
 ![The parallel proton firehose compared with Astfalk and Jenko (2018)]({{ '/assets/images/hermite_laguerre_quasilinear.png' | relative_url }})
 
@@ -27,7 +27,7 @@ Python scripts that expand plasma velocity distribution functions in orthogonal 
 
 ## Electron heat flux: a Hermite–Laguerre quasilinear model
 
-The electron version of the quasilinear model: a temperature gradient drives the heat flux, collisions relax it, and parallel whistler waves scatter the electrons. It reproduces the Spitzer–Härm heat flux in the collisional limit and is built to find where, and why, the solar wind heat flux departs from it.
+The electron version of the quasilinear model: a temperature gradient drives the heat flux, collisions relax it, and parallel whistler waves scatter the electrons. It reproduces the [Spitzer–Härm](https://doi.org/10.1103/PhysRev.89.977) heat flux in the collisional limit and is built to find where, and why, the solar wind heat flux departs from it.
 
 ![The collisional heat flux compared with Spitzer and Härm]({{ '/assets/images/electron_heat_flux.png' | relative_url }})
 
@@ -56,6 +56,10 @@ A large-amplitude Alfvén wave in the solar wind can decay into a forward acoust
 ![Growth rate and normal modes of the parametric decay instability with helium]({{ '/assets/images/parametric_decay_helium.png' | relative_url }})
 
 *Top: the growth rate of the parametric decay instability, $\gamma^{\mathrm{PDI}}/\omega_{c,p}$, against wavenumber $k v_{A,p}/\omega_{c,p}$. Bottom: the real frequencies $\omega/\omega_{c,p}$ of the normal modes. The parameters are in the box, with $\eta$ the helium-to-proton density ratio and $\beta_p$, $\beta_a$ and $\beta_e$ the proton, helium and electron plasma betas.*
+
+![Fastest-growing oblique modes of the parametric decay instability with helium]({{ '/assets/images/parametric_decay_oblique.png' | relative_url }})
+
+*The parametric decay instability for oblique wavevectors, in $(k_\parallel/k_0, k_\perp/k_0)$, for helium with $m_i/m_p = 4$, $Z_i = 2$, $\eta = n_i/n_p = 0.04$, drift $U = V_i/v_{Ap} = 0.9$, pump amplitude $A = (\delta B_0/B_0)^2 = 0.3$ and pump frequency $\omega_0/\Omega_p = 0.0975$. Left: the growth rate of the fastest-growing mode, $\gamma/\omega_0$, with the maximum marked by the cross. Middle: its real frequency $\mathrm{Re}(\omega)/\omega_0$. Right: its compressibility, $\delta B_\parallel/\delta B$.*
 
 [Code on GitHub](https://github.com/jessecob13/collisionless-isotropisation)
 
